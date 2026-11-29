@@ -1,6 +1,5 @@
 {
   "seen": [
-    "2026-08-2217:56|ARRIVAL|PRINCESS MARIAM [TZ]",
     "2026-08-2222:57|DEPARTURE|PRINCESS MARIAM [TZ]",
     "2026-08-2307:38|DEPARTURE|AXIS I [TG]",
     "2026-08-2307:48|DEPARTURE|BR_BROTHER [KM]",
@@ -499,7 +498,8 @@
     "305018300|DEPARTURE|2026-11-2710:30",
     "255806196|DEPARTURE|2026-11-2800:32",
     "620843000|ARRIVAL|2026-11-2804:41",
-    "671811000|ARRIVAL|2026-11-2814:45"
+    "671811000|ARRIVAL|2026-11-2814:45",
+    "671028100|DEPARTURE|2026-11-2904:39"
   ],
   "update_offset": 362578853,
   "last_summary_date": "2026-11-29",
@@ -507,6 +507,8 @@
   "pending": {},
   "zone_vessels": {},
   "last_zone_summary_date": "2026-11-29",
-  "recent_departures": {},
-  "last_success_at": "2026-11-29T08:30:35.425384+03:00"
+  "recent_departures": {
+    "671028100": "2026-11-29T08:45:30.507051+03:00"
+  },
+  "last_success_at": "2026-11-29T08:45:25.178492+03:00"
 }
