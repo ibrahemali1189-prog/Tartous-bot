@@ -1,6 +1,5 @@
 {
   "seen": [
-    "2026-08-2419:20|DEPARTURE|AXIS I [TG]",
     "2026-08-2501:06|DEPARTURE|BR_BROTHER [KM]",
     "2026-08-2504:06|DEPARTURE|CMA CGM SINTRA [MT]",
     "2026-08-2505:48|DEPARTURE|JUMARD [SM]",
@@ -499,7 +498,8 @@
     "671012100|DEPARTURE|2026-11-3017:50",
     "671012100|DEPARTURE|2026-12-0105:04",
     "671100100|DEPARTURE|2026-12-0104:21",
-    "671012100|ARRIVAL|2026-11-3017:55"
+    "671012100|ARRIVAL|2026-11-3017:55",
+    "319144400|DEPARTURE|2026-12-0203:30"
   ],
   "update_offset": 362578853,
   "last_summary_date": "2026-12-02",
@@ -507,6 +507,8 @@
   "pending": {},
   "zone_vessels": {},
   "last_zone_summary_date": "2026-12-02",
-  "recent_departures": {},
-  "last_success_at": "2026-12-02T08:00:37.233859+03:00"
+  "recent_departures": {
+    "319144400": "2026-12-02T08:15:30.669118+03:00"
+  },
+  "last_success_at": "2026-12-02T08:15:25.236034+03:00"
 }
