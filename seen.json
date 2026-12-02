@@ -1,7 +1,5 @@
 {
   "seen": [
-    "2026-08-2505:48|DEPARTURE|JUMARD [SM]",
-    "2026-08-2505:58|ARRIVAL|AXIS I [TG]",
     "2026-08-2506:32|ARRIVAL|VICTORY [LB]",
     "2026-08-2514:55|ARRIVAL|CATIVERA [PA]",
     "2026-08-2515:12|DEPARTURE|MARIA QUEEN [SL]",
@@ -499,7 +497,9 @@
     "671012100|ARRIVAL|2026-11-3017:55",
     "319144400|DEPARTURE|2026-12-0203:30",
     "341063002|ARRIVAL|2026-12-0206:01",
-    "375797000|ARRIVAL|2026-12-0205:58"
+    "375797000|ARRIVAL|2026-12-0205:58",
+    "671012100|ARRIVAL|2026-12-0213:18",
+    "620021000|ARRIVAL|2026-12-0212:49"
   ],
   "update_offset": 362578853,
   "last_summary_date": "2026-12-02",
@@ -508,5 +508,5 @@
   "zone_vessels": {},
   "last_zone_summary_date": "2026-12-02",
   "recent_departures": {},
-  "last_success_at": "2026-12-02T16:15:26.404946+03:00"
+  "last_success_at": "2026-12-02T16:45:28.670631+03:00"
 }
