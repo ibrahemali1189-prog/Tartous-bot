@@ -502,11 +502,11 @@
     "620021000|ARRIVAL|2026-12-0212:49"
   ],
   "update_offset": 362578853,
-  "last_summary_date": "2026-12-03",
+  "last_summary_date": "2026-12-04",
   "last_expected_sent": "2026-12-04T06:01:24.705872+03:00",
   "pending": {},
   "zone_vessels": {},
   "last_zone_summary_date": "2026-12-04",
   "recent_departures": {},
-  "last_success_at": "2026-12-04T07:45:23.699066+03:00"
+  "last_success_at": "2026-12-04T08:00:50.834831+03:00"
 }
