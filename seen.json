@@ -1,6 +1,5 @@
 {
   "seen": [
-    "2026-08-2611:25|ARRIVAL|PRINCESS MARIAM [TZ]",
     "2026-08-2616:19|DEPARTURE|ALKADI BEY [SL]",
     "2026-08-2617:34|DEPARTURE|VICTORY [LB]",
     "2026-08-2618:09|DEPARTURE|BLACK SEA [KM]",
@@ -499,7 +498,8 @@
     "273259700|DEPARTURE|2026-12-0504:13",
     "375797000|ARRIVAL|2026-12-0505:58",
     "450553000|ARRIVAL|2026-12-0505:53",
-    "375797000|DEPARTURE|2026-12-0505:41"
+    "375797000|DEPARTURE|2026-12-0505:41",
+    "667002216|DEPARTURE|2026-12-0515:28"
   ],
   "update_offset": 362578853,
   "last_summary_date": "2026-12-05",
@@ -507,6 +507,8 @@
   "pending": {},
   "zone_vessels": {},
   "last_zone_summary_date": "2026-12-05",
-  "recent_departures": {},
-  "last_success_at": "2026-12-05T19:00:31.041557+03:00"
+  "recent_departures": {
+    "667002216": "2026-12-05T19:15:30.044193+03:00"
+  },
+  "last_success_at": "2026-12-05T19:15:23.525314+03:00"
 }
