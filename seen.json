@@ -1,7 +1,5 @@
 {
   "seen": [
-    "2026-08-2617:34|DEPARTURE|VICTORY [LB]",
-    "2026-08-2618:09|DEPARTURE|BLACK SEA [KM]",
     "2026-08-2619:11|DEPARTURE|MED ROSE [KN]",
     "2026-08-2714:03|ARRIVAL|ANUBIS [TZ]",
     "2026-08-2715:37|DEPARTURE|IBRAHIM B [KN]",
@@ -499,7 +497,9 @@
     "450553000|ARRIVAL|2026-12-0505:53",
     "375797000|DEPARTURE|2026-12-0505:41",
     "667002216|DEPARTURE|2026-12-0515:28",
-    "620999052|DEPARTURE|2026-12-0516:54"
+    "620999052|DEPARTURE|2026-12-0516:54",
+    "671012100|DEPARTURE|2026-12-0616:21",
+    "577530000|DEPARTURE|2026-12-0616:20"
   ],
   "update_offset": 362578853,
   "last_summary_date": "2026-12-06",
@@ -507,6 +507,9 @@
   "pending": {},
   "zone_vessels": {},
   "last_zone_summary_date": "2026-12-06",
-  "recent_departures": {},
-  "last_success_at": "2026-12-06T19:15:22.538734+03:00"
+  "recent_departures": {
+    "671012100": "2026-12-06T19:30:34.787154+03:00",
+    "577530000": "2026-12-06T19:30:48.041751+03:00"
+  },
+  "last_success_at": "2026-12-06T19:30:29.919874+03:00"
 }
