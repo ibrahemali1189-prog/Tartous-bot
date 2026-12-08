@@ -1,6 +1,5 @@
 {
   "seen": [
-    "2026-08-2717:45|ARRIVAL|GARLAND [PA]",
     "2026-08-2806:19|DEPARTURE|AXIS I [TG]",
     "2026-08-2808:00|ARRIVAL|AXIS I [TG]",
     "2026-08-2821:16|DEPARTURE|LADY ANITA [TG]",
@@ -499,7 +498,8 @@
     "671012100|ARRIVAL|2026-12-0616:28",
     "450553000|DEPARTURE|2026-12-0806:34",
     "630001069|ARRIVAL|2026-12-0813:08",
-    "371839000|ARRIVAL|2026-12-0814:36"
+    "371839000|ARRIVAL|2026-12-0814:36",
+    "620843000|DEPARTURE|2026-12-0817:11"
   ],
   "update_offset": 362578853,
   "last_summary_date": "2026-12-08",
@@ -507,6 +507,8 @@
   "pending": {},
   "zone_vessels": {},
   "last_zone_summary_date": "2026-12-08",
-  "recent_departures": {},
-  "last_success_at": "2026-12-08T21:15:23.896247+03:00"
+  "recent_departures": {
+    "620843000": "2026-12-08T21:30:41.260421+03:00"
+  },
+  "last_success_at": "2026-12-08T21:30:35.069202+03:00"
 }
