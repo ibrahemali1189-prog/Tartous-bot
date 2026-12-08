@@ -1,6 +1,5 @@
 {
   "seen": [
-    "2026-08-2714:03|ARRIVAL|ANUBIS [TZ]",
     "2026-08-2715:37|DEPARTURE|IBRAHIM B [KN]",
     "2026-08-2717:41|ARRIVAL|ALAA M [KN]",
     "2026-08-2717:45|ARRIVAL|GARLAND [PA]",
@@ -499,7 +498,8 @@
     "620999052|DEPARTURE|2026-12-0516:54",
     "671012100|DEPARTURE|2026-12-0616:21",
     "577530000|DEPARTURE|2026-12-0616:20",
-    "671012100|ARRIVAL|2026-12-0616:28"
+    "671012100|ARRIVAL|2026-12-0616:28",
+    "450553000|DEPARTURE|2026-12-0806:34"
   ],
   "update_offset": 362578853,
   "last_summary_date": "2026-12-08",
@@ -507,6 +507,8 @@
   "pending": {},
   "zone_vessels": {},
   "last_zone_summary_date": "2026-12-08",
-  "recent_departures": {},
-  "last_success_at": "2026-12-08T09:30:30.393915+03:00"
+  "recent_departures": {
+    "450553000": "2026-12-08T09:45:31.095847+03:00"
+  },
+  "last_success_at": "2026-12-08T09:45:26.328679+03:00"
 }
