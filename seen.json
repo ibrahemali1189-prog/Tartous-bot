@@ -1,7 +1,5 @@
 {
   "seen": [
-    "2026-08-2823:13|ARRIVAL|AXIS I [TG]",
-    "2026-08-2908:12|DEPARTURE|POLARIS Z [KN]",
     "2026-08-2909:09|DEPARTURE|AXIS I [TG]",
     "2026-08-2910:30|ARRIVAL|AXIS I [TG]",
     "2026-08-3005:46|DEPARTURE|CATIVERA [PA]",
@@ -499,7 +497,9 @@
     "677064500|DEPARTURE|2026-12-0901:08",
     "370264000|ARRIVAL|2026-12-0903:43",
     "667001963|DEPARTURE|2026-12-0910:10",
-    "351325000|ARRIVAL|2026-12-0917:45"
+    "351325000|ARRIVAL|2026-12-0917:45",
+    "511101033|ARRIVAL|2026-12-1012:53",
+    "370264000|DEPARTURE|2026-12-1012:32"
   ],
   "update_offset": 362578853,
   "last_summary_date": "2026-12-10",
@@ -507,6 +507,8 @@
   "pending": {},
   "zone_vessels": {},
   "last_zone_summary_date": "2026-12-10",
-  "recent_departures": {},
-  "last_success_at": "2026-12-10T15:30:33.207071+03:00"
+  "recent_departures": {
+    "370264000": "2026-12-10T16:00:48.594655+03:00"
+  },
+  "last_success_at": "2026-12-10T16:00:38.224347+03:00"
 }
