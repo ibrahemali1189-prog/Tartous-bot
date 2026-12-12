@@ -1,6 +1,5 @@
 {
   "seen": [
-    "2026-08-3006:58|ARRIVAL|ANUBIS [TZ]",
     "2026-08-3008:44|DEPARTURE|AXIS I [TG]",
     "2026-08-3009:52|ARRIVAL|AXIS I [TG]",
     "2026-08-3010:07|DEPARTURE|AXIS I [TG]",
@@ -499,14 +498,15 @@
     "341869001|ARRIVAL|2026-12-1105:49",
     "351325000|DEPARTURE|2026-12-1202:51",
     "511100756|DEPARTURE|2026-12-1203:29",
-    "667002216|DEPARTURE|2026-12-1205:52"
+    "667002216|DEPARTURE|2026-12-1205:52",
+    "341797000|ARRIVAL|2026-12-1215:00"
   ],
   "update_offset": 362578853,
   "last_summary_date": "2026-12-12",
-  "last_expected_sent": "2026-12-12T16:16:34.532532+03:00",
+  "last_expected_sent": "2026-12-12T19:16:38.125580+03:00",
   "pending": {},
   "zone_vessels": {},
   "last_zone_summary_date": "2026-12-12",
   "recent_departures": {},
-  "last_success_at": "2026-12-12T19:00:35.101011+03:00"
+  "last_success_at": "2026-12-12T19:15:26.413342+03:00"
 }
