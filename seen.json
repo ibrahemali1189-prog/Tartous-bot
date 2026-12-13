@@ -503,12 +503,12 @@
   ],
   "update_offset": 362578853,
   "last_summary_date": "2026-12-13",
-  "last_expected_sent": "2026-12-13T20:16:27.281716+03:00",
+  "last_expected_sent": "2026-12-13T23:16:28.177139+03:00",
   "pending": {},
   "zone_vessels": {},
   "last_zone_summary_date": "2026-12-13",
   "recent_departures": {
     "671506100": "2026-12-13T20:30:36.459816+03:00"
   },
-  "last_success_at": "2026-12-13T23:00:34.255895+03:00"
+  "last_success_at": "2026-12-13T23:15:30.168830+03:00"
 }
