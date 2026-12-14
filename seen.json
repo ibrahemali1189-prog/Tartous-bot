@@ -1,6 +1,5 @@
 {
   "seen": [
-    "2026-08-3115:19|DEPARTURE|IBRAHIM B [KN]",
     "2026-08-3116:03|DEPARTURE|ANUBIS [TZ]",
     "2026-08-3116:33|ARRIVAL|MANASSA MIRA M [PW]",
     "2026-08-3118:15|DEPARTURE|CAPTAIN OSAMA [BB]",
@@ -499,14 +498,17 @@
     "273613220|DEPARTURE|2026-12-1311:48",
     "375797000|DEPARTURE|2026-12-1311:45",
     "667002216|ARRIVAL|2026-12-1313:25",
-    "671506100|DEPARTURE|2026-12-1316:35"
+    "671506100|DEPARTURE|2026-12-1316:35",
+    "371839000|DEPARTURE|2026-12-1404:24"
   ],
   "update_offset": 362578853,
-  "last_summary_date": "2026-12-13",
+  "last_summary_date": "2026-12-14",
   "last_expected_sent": "2026-12-14T05:31:36.461321+03:00",
   "pending": {},
   "zone_vessels": {},
   "last_zone_summary_date": "2026-12-14",
-  "recent_departures": {},
-  "last_success_at": "2026-12-14T07:45:22.710448+03:00"
+  "recent_departures": {
+    "371839000": "2026-12-14T08:00:37.688808+03:00"
+  },
+  "last_success_at": "2026-12-14T08:00:32.907683+03:00"
 }
