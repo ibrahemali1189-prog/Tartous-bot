@@ -502,7 +502,7 @@
     "636093387|ARRIVAL|2026-12-1703:59"
   ],
   "update_offset": 362578853,
-  "last_summary_date": "2026-12-16",
+  "last_summary_date": "2026-12-17",
   "last_expected_sent": "2026-12-17T07:16:35.912323+03:00",
   "pending": {},
   "zone_vessels": {},
@@ -510,5 +510,5 @@
   "recent_departures": {
     "352003774": "2026-12-17T02:15:35.371737+03:00"
   },
-  "last_success_at": "2026-12-17T07:45:22.605061+03:00"
+  "last_success_at": "2026-12-17T08:00:36.742248+03:00"
 }
