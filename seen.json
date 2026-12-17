@@ -1,6 +1,5 @@
 {
   "seen": [
-    "2026-09-0412:53|DEPARTURE|PRINCESS MARIAM [TZ]",
     "2026-09-0418:27|ARRIVAL|IBRAHIM B [KN]",
     "2026-09-0418:54|DEPARTURE|MARWA  STAR [TG]",
     "2026-09-0419:10|DEPARTURE|IBRAHIM B [KN]",
@@ -499,16 +498,17 @@
     "249157000|ARRIVAL|2026-12-1614:38",
     "375797000|DEPARTURE|2026-12-1614:25",
     "667002087|DEPARTURE|2026-12-1615:38",
-    "352003774|DEPARTURE|2026-12-1622:22"
+    "352003774|DEPARTURE|2026-12-1622:22",
+    "636093387|ARRIVAL|2026-12-1703:59"
   ],
   "update_offset": 362578853,
   "last_summary_date": "2026-12-16",
-  "last_expected_sent": "2026-12-17T03:46:32.074113+03:00",
+  "last_expected_sent": "2026-12-17T07:16:35.912323+03:00",
   "pending": {},
   "zone_vessels": {},
-  "last_zone_summary_date": "2026-12-16",
+  "last_zone_summary_date": "2026-12-17",
   "recent_departures": {
     "352003774": "2026-12-17T02:15:35.371737+03:00"
   },
-  "last_success_at": "2026-12-17T06:45:23.871153+03:00"
+  "last_success_at": "2026-12-17T07:15:28.451176+03:00"
 }
