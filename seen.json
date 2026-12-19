@@ -1,6 +1,5 @@
 {
   "seen": [
-    "2026-09-0518:40|DEPARTURE|AXIS I [TG]",
     "2026-09-0521:47|DEPARTURE|SAMRO [KN]",
     "2026-09-0608:34|ARRIVAL|IBRAHIM B [KN]",
     "2026-09-0608:43|DEPARTURE|AXIS I [TG]",
@@ -499,7 +498,8 @@
     "667002087|DEPARTURE|2026-12-1715:29",
     "667002375|DEPARTURE|2026-12-1715:26",
     "341288000|DEPARTURE|2026-12-1808:25",
-    "249157000|DEPARTURE|2026-12-1809:50"
+    "249157000|DEPARTURE|2026-12-1809:50",
+    "671012100|DEPARTURE|2026-12-1915:07"
   ],
   "update_offset": 362578853,
   "last_summary_date": "2026-12-19",
@@ -507,6 +507,8 @@
   "pending": {},
   "zone_vessels": {},
   "last_zone_summary_date": "2026-12-19",
-  "recent_departures": {},
-  "last_success_at": "2026-12-19T18:30:37.843449+03:00"
+  "recent_departures": {
+    "671012100": "2026-12-19T18:45:36.242250+03:00"
+  },
+  "last_success_at": "2026-12-19T18:45:30.382028+03:00"
 }
