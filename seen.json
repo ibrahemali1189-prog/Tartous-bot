@@ -507,8 +507,6 @@
   "pending": {},
   "zone_vessels": {},
   "last_zone_summary_date": "2026-12-23",
-  "recent_departures": {
-    "375797000": "2026-12-23T09:46:00.029344+03:00"
-  },
-  "last_success_at": "2026-12-23T15:45:31.244646+03:00"
+  "recent_departures": {},
+  "last_success_at": "2026-12-23T16:01:00.103633+03:00"
 }
