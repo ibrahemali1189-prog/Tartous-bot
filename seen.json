@@ -1,7 +1,5 @@
 {
   "seen": [
-    "2026-09-0811:52|DEPARTURE|ATHENAI [GW]",
-    "2026-09-0814:31|ARRIVAL|ATHENAI [GW]",
     "2026-09-0815:33|DEPARTURE|AXIS I [TG]",
     "2026-09-0815:48|ARRIVAL|AXIS I [TG]",
     "2026-09-0905:19|DEPARTURE|GARLAND [PA]",
@@ -499,7 +497,9 @@
     "511100872|ARRIVAL|2026-12-2304:25",
     "273254900|ARRIVAL|2026-12-2306:10",
     "375797000|ARRIVAL|2026-12-2306:06",
-    "375797000|DEPARTURE|2026-12-2305:58"
+    "375797000|DEPARTURE|2026-12-2305:58",
+    "667002087|DEPARTURE|2026-12-2405:05",
+    "671978000|ARRIVAL|2026-12-2320:57"
   ],
   "update_offset": 362578853,
   "last_summary_date": "2026-12-24",
@@ -507,6 +507,8 @@
   "pending": {},
   "zone_vessels": {},
   "last_zone_summary_date": "2026-12-24",
-  "recent_departures": {},
-  "last_success_at": "2026-12-24T08:00:39.544970+03:00"
+  "recent_departures": {
+    "667002087": "2026-12-24T08:15:31.774100+03:00"
+  },
+  "last_success_at": "2026-12-24T08:15:26.479553+03:00"
 }
