@@ -1,6 +1,5 @@
 {
   "seen": [
-    "2026-09-2306:22|DEPARTURE|ALMERAY [VC]",
     "2026-09-2311:10|DEPARTURE|JUMARD [SM]",
     "2026-09-2311:49|ARRIVAL|BRAVE ARSENAL [BB]",
     "2026-09-2407:15|DEPARTURE|MERCY [KN]",
@@ -499,16 +498,17 @@
     "205393000|ARRIVAL|2026-12-2722:34",
     "205393000|ARRIVAL|2026-12-2800:01",
     "205393000|DEPARTURE|2026-12-2723:22",
-    "205393000|DEPARTURE|2026-12-2801:14"
+    "205393000|DEPARTURE|2026-12-2801:14",
+    "205393000|ARRIVAL|2026-12-2801:58"
   ],
   "update_offset": 362578853,
   "last_summary_date": "2026-12-27",
-  "last_expected_sent": "2026-12-28T02:31:18.573831+03:00",
+  "last_expected_sent": "2026-12-28T05:31:18.864466+03:00",
   "pending": {},
   "zone_vessels": {},
   "last_zone_summary_date": "2026-12-27",
   "recent_departures": {
     "205393000": "2026-12-28T04:30:40.257824+03:00"
   },
-  "last_success_at": "2026-12-28T05:15:31.541085+03:00"
+  "last_success_at": "2026-12-28T05:30:39.629081+03:00"
 }
