@@ -506,9 +506,9 @@
   "last_expected_sent": "2027-01-01T05:46:07.157022+03:00",
   "pending": {},
   "zone_vessels": {},
-  "last_zone_summary_date": "2026-12-31",
+  "last_zone_summary_date": "2027-01-01",
   "recent_departures": {
     "205393000": "2027-01-01T06:45:32.999723+03:00"
   },
-  "last_success_at": "2027-01-01T06:45:26.935500+03:00"
+  "last_success_at": "2027-01-01T07:45:24.736877+03:00"
 }
